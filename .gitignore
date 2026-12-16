@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.sqlite
+*.sqlite3
+*.db
+*.db-*
+.env
+.env.*
+!.env.example
+# Frontend
+node_modules/
+dist/
+.vite/
+# Local OS and editor
+.DS_Store
+*.save
+*.bak
+*.log
